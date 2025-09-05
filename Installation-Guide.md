@@ -1,7 +1,7 @@
-- [English](#Installation Guide)
+- [English](#Installation-Guide)
 - [简体中文](#安装指南)
 
-# Installation Guide
+# Installation-Guide
 
 # Run through executable files
 ## Linux
